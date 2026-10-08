@@ -3,19 +3,29 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>مینا | نرم‌افزار مدیریت مطب دندان‌پزشکی</title>
+    <title>ویترا لایف | نرم‌افزار مدیریت مطب دندان‌پزشکی</title>
     <meta
       name="description"
-      content="مینا، محیطی ساده و یکپارچه برای مدیریت نوبت‌ها، پرونده بیماران، امور مالی و ارتباط با مراجعین مطب دندان‌پزشکی."
+      content="ویترا لایف، محیطی ساده و یکپارچه برای مدیریت نوبت‌ها، پرونده بیماران، امور مالی و ارتباط با مراجعین مطب دندان‌پزشکی."
     />
     <meta name="theme-color" content="#ffffff" />
-    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+    <link rel="icon" type="image/x-icon" href="/vitra-life-favicon.svg">
     <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-Variable-font-face.css"
+      rel="preload"
+      href="./fonts/Vazirmatn-Variable.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
     />
 
     <style>
+      @font-face {
+        font-family: "Vazirmatn";
+        src: url("./fonts/Vazirmatn-Variable.woff2") format("woff2");
+        font-weight: 100 900;
+        font-style: normal;
+        font-display: swap;
+      }
       :root {
         --bg: #ffffff;
         --mist: #f4f6f6;
@@ -318,9 +328,10 @@
         font-size: 1.3rem;
         line-height: 1;
       }
-      .brand svg {
-        width: 26px;
-        height: 26px;
+      .brand svg,
+      .brand img {
+        width: 36px;
+        height: 36px;
         color: var(--teal);
       }
       .nav-links {
@@ -2764,31 +2775,24 @@
     <!-- ============================ ناوبری ============================ -->
     <header class="nav" id="nav">
       <div class="wrap nav-in">
-        <a class="brand" href="#top" aria-label="مینا، صفحه اصلی">
-          <svg aria-hidden="true"><use href="#i-tooth" /></svg>مینا
+        <a class="brand" href="#top" aria-label="ویترا لایف، صفحه اصلی">
+          <img src="./vitra-life-favicon.svg" alt="" width="36" height="36" />
+          ویترا لایف
         </a>
         <nav class="nav-links" aria-label="ناوبری اصلی">
           <a href="#product">محصول</a>
           <a href="#features">امکانات</a>
           <a href="#assistant">دستیار هوشمند</a>
-          <a href="#start">قیمت</a>
+          <a href="#start">درخواست همکاری</a>
           <a href="#faq">پرسش‌های متداول</a>
         </nav>
         <div class="nav-cta">
-          <button
-            class="btn btn-text"
-            type="button"
-            data-open="signup"
-            data-mode="login"
-          >
-            ورود
-          </button>
           <button
             class="btn btn-primary btn-sm"
             type="button"
             data-open="signup"
           >
-            شروع رایگان
+            درخواست دمو
           </button>
           <button
             class="burger"
@@ -2807,16 +2811,8 @@
       <a href="#product">محصول</a>
       <a href="#features">امکانات</a>
       <a href="#assistant">دستیار هوشمند</a>
-      <a href="#start">قیمت</a>
+      <a href="#start">درخواست همکاری</a>
       <a href="#faq">پرسش‌های متداول</a>
-      <button
-        class="btn btn-ghost"
-        type="button"
-        data-open="signup"
-        data-mode="login"
-      >
-        ورود
-      </button>
     </nav>
 
     <main id="main">
@@ -2836,18 +2832,9 @@
               type="button"
               data-open="signup"
             >
-              شروع رایگان
-            </button>
-            <button
-              class="btn btn-ghost btn-lg"
-              type="button"
-              data-open="partner"
-              data-type="درخواست دمو"
-            >
               درخواست دمو
             </button>
           </div>
-          <p class="hero-note">بدون نیاز به نصب</p>
         </div>
 
         <div class="hero-stage">
@@ -2863,7 +2850,8 @@
               <div class="app" aria-hidden="true">
                 <aside class="side">
                   <div class="side-brand">
-                    <svg><use href="#i-tooth" /></svg>مینا
+                     <img src="./vitra-life-favicon.svg" alt="" width="26" height="26" />
+                    ویترا لایف
                   </div>
                   <div class="side-item on">
                     <svg class="ico"><use href="#i-home" /></svg>پیشخوان
@@ -2893,13 +2881,13 @@
                     <svg class="ico"><use href="#i-gear" /></svg>تنظیمات
                   </div>
                   <div class="side-foot">
-                    <span class="av av-t">ن‌ر</span>دکتر نیلوفر رستمی
+                    <span class="av av-t">م‌ط</span>دکتر محمد طالبی
                   </div>
                 </aside>
                 <div class="main">
                   <div class="top">
                     <div>
-                      <div class="top-title">صبح بخیر، دکتر رستمی</div>
+                      <div class="top-title">صبح بخیر، دکتر طالبی</div>
                       <div class="top-sub">شنبه ۱۱ مهر ۱۴۰۵</div>
                     </div>
                     <div class="search">
@@ -2939,41 +2927,41 @@
                       </div>
                       <ul class="rows">
                         <li>
-                          <span class="t">۹:۰۰</span><span class="av">س‌م</span
+                          <span class="t">۹:۰۰</span><span class="av">م‌ط</span
                           ><span class="who"
-                            ><b>سارا محمدی</b><span>ترمیم دندان ۳۶</span></span
+                            ><b>محمد طالبی</b><span>ترمیم دندان ۳۶</span></span
                           ><span class="badge">انجام شد</span>
                         </li>
                         <li>
-                          <span class="t">۹:۴۵</span><span class="av">ر‌ک</span
+                          <span class="t">۹:۴۵</span><span class="av">ج‌ه</span
                           ><span class="who"
-                            ><b>رضا کریمی</b
+                            ><b>جم هجرتی</b
                             ><span>عصب‌کشی، جلسه دوم</span></span
                           ><span class="badge b-ok">در حال درمان</span>
                         </li>
                         <li>
-                          <span class="t">۱۰:۳۰</span><span class="av">م‌ا</span
+                          <span class="t">۱۰:۳۰</span><span class="av">ن‌ا</span
                           ><span class="who"
-                            ><b>مریم احمدی</b
+                            ><b>ناصر اسپری‌پور</b
                             ><span>معاینه و رادیوگرافی</span></span
                           ><span class="badge b-ok">در اتاق انتظار</span>
                         </li>
                         <li>
-                          <span class="t">۱۱:۱۵</span><span class="av">ع‌ر</span
+                          <span class="t">۱۱:۱۵</span><span class="av">م‌ط</span
                           ><span class="who"
-                            ><b>علی رضایی</b><span>جرم‌گیری</span></span
+                            ><b>محمد طالبی</b><span>جرم‌گیری</span></span
                           ><span class="badge">تأیید شده</span>
                         </li>
                         <li>
-                          <span class="t">۱۲:۰۰</span><span class="av">ن‌ح</span
+                          <span class="t">۱۲:۰۰</span><span class="av">ج‌ه</span
                           ><span class="who"
-                            ><b>نرگس حسینی</b><span>مشاوره ایمپلنت</span></span
+                            ><b>جم هجرتی</b><span>مشاوره ایمپلنت</span></span
                           ><span class="badge b-wait">در انتظار تأیید</span>
                         </li>
                         <li class="hide-s">
-                          <span class="t">۱۶:۳۰</span><span class="av">ح‌ص</span
+                          <span class="t">۱۶:۳۰</span><span class="av">ن‌ا</span
                           ><span class="who"
-                            ><b>حمید صادقی</b><span>تحویل روکش</span></span
+                            ><b>ناصر اسپری‌پور</b><span>تحویل روکش</span></span
                           ><span class="badge">تأیید شده</span>
                         </li>
                       </ul>
@@ -2989,9 +2977,9 @@
                         <div class="panel-h">هشدارها<span>۳ مورد</span></div>
                         <ul class="alerts">
                           <li>۳ نوبت فردا هنوز تأیید نشده است.</li>
-                          <li class="r">قسط دوم رضا کریمی سررسید شده است.</li>
+                          <li class="r">قسط دوم جم هجرتی سررسید شده است.</li>
                           <li class="g">
-                            تصویر رادیوگرافی مریم احمدی به پرونده اضافه شد.
+                            تصویر رادیوگرافی ناصر اسپری‌پور به پرونده اضافه شد.
                           </li>
                         </ul>
                       </div>
@@ -3069,49 +3057,49 @@
                     ><span class="hr" style="grid-row: 8">۱۸</span>
 
                     <div class="appt mute c1" style="grid-row: 2">
-                      <b>سارا محمدی</b><span>ترمیم</span>
+                      <b>محمد طالبی</b><span>ترمیم</span>
                     </div>
                     <div class="appt sel c1" style="grid-row: 3/5">
-                      <b>مریم احمدی</b><span>معاینه و رادیوگرافی</span>
+                      <b>ناصر اسپری‌پور</b><span>معاینه و رادیوگرافی</span>
                     </div>
                     <div class="appt wait c1" style="grid-row: 5">
-                      <b>نرگس حسینی</b><span>مشاوره ایمپلنت</span>
+                      <b>جم هجرتی</b><span>مشاوره ایمپلنت</span>
                     </div>
                     <div class="appt c1" style="grid-row: 7">
-                      <b>حمید صادقی</b><span>تحویل روکش</span>
+                      <b>ناصر اسپری‌پور</b><span>تحویل روکش</span>
                     </div>
                     <div class="appt c2" style="grid-row: 2/4">
-                      <b>کاوه مرادی</b><span>جراحی دندان عقل</span>
+                      <b>محمد طالبی</b><span>جراحی دندان عقل</span>
                     </div>
                     <div class="appt wait c2" style="grid-row: 4">
-                      <b>الهام نوری</b><span>معاینه</span>
+                      <b>جم هجرتی</b><span>معاینه</span>
                     </div>
                     <div class="appt c2" style="grid-row: 6/8">
-                      <b>بهرام اکبری</b><span>ایمپلنت، مرحله اول</span>
+                      <b>ناصر اسپری‌پور</b><span>ایمپلنت، مرحله اول</span>
                     </div>
                     <div class="appt c3" style="grid-row: 3">
-                      <b>زهرا موسوی</b><span>جرم‌گیری</span>
+                      <b>محمد طالبی</b><span>جرم‌گیری</span>
                     </div>
                     <div class="appt c3" style="grid-row: 4/6">
-                      <b>رضا کریمی</b><span>عصب‌کشی، جلسه سوم</span>
+                      <b>جم هجرتی</b><span>عصب‌کشی، جلسه سوم</span>
                     </div>
                     <div class="appt wait c3" style="grid-row: 7">
-                      <b>پریسا شریفی</b><span>ارتودنسی</span>
+                      <b>جم هجرتی</b><span>ارتودنسی</span>
                     </div>
                     <div class="appt c4" style="grid-row: 2">
-                      <b>امیر جعفری</b><span>ترمیم</span>
+                      <b>ناصر اسپری‌پور</b><span>ترمیم</span>
                     </div>
                     <div class="appt c4" style="grid-row: 6/8">
-                      <b>لیلا قاسمی</b><span>روکش</span>
+                      <b>محمد طالبی</b><span>روکش</span>
                     </div>
                     <div class="appt c5" style="grid-row: 3/5">
-                      <b>مهدی کاظمی</b><span>ایمپلنت</span>
+                      <b>جم هجرتی</b><span>ایمپلنت</span>
                     </div>
                     <div class="appt wait c5" style="grid-row: 6">
-                      <b>شیرین امینی</b><span>معاینه</span>
+                      <b>ناصر اسپری‌پور</b><span>معاینه</span>
                     </div>
                     <div class="appt c6" style="grid-row: 2/4">
-                      <b>فرهاد یوسفی</b><span>عصب‌کشی</span>
+                      <b>محمد طالبی</b><span>عصب‌کشی</span>
                     </div>
                     <div class="appt mute c6" style="grid-row: 5">
                       <b>تعطیل از ۱۲</b><span>نیم‌روز</span>
@@ -3120,9 +3108,9 @@
                 </div>
                 <aside class="ws-drawer">
                   <div class="ws-pt">
-                    <span class="av av-t av-lg">م‌ا</span>
+                    <span class="av av-t av-lg">ن‌ا</span>
                     <div>
-                      <b>مریم احمدی</b><span>امروز، ۱۰:۰۰ تا ۱۱:۰۰</span>
+                      <b>ناصر اسپری‌پور</b><span>امروز، ۱۰:۰۰ تا ۱۱:۰۰</span>
                     </div>
                   </div>
                   <div class="ws-block" data-zone="file">
@@ -3225,10 +3213,10 @@
                   <div class="tgrid day">
                     <span class="hd" style="grid-column: 1; border: 0"></span>
                     <span class="hd" style="grid-column: 2"
-                      ><span><b>یونیت ۱</b>دکتر رستمی</span></span
+                      ><span><b>یونیت ۱</b>دکتر طالبی</span></span
                     >
                     <span class="hd" style="grid-column: 3"
-                      ><span><b>یونیت ۲</b>دکتر امیری</span></span
+                      ><span><b>یونیت ۲</b>دکتر هجرتی</span></span
                     >
                     <span class="hr" style="grid-row: 2">۹:۰۰</span
                     ><span class="hr" style="grid-row: 4">۱۰:۰۰</span
@@ -3238,38 +3226,38 @@
                       class="appt mute"
                       style="grid-column: 2; grid-row: 2/3"
                     >
-                      <b>سارا محمدی</b>
+                      <b>محمد طالبی</b>
                     </div>
                     <div class="appt" style="grid-column: 2; grid-row: 3/5">
-                      <b>رضا کریمی</b><span>عصب‌کشی، جلسه دوم</span>
+                      <b>جم هجرتی</b><span>عصب‌کشی، جلسه دوم</span>
                     </div>
                     <div class="appt" style="grid-column: 2; grid-row: 5/7">
-                      <b>مریم احمدی</b><span>معاینه و رادیوگرافی</span>
+                      <b>ناصر اسپری‌پور</b><span>معاینه و رادیوگرافی</span>
                     </div>
                     <div
                       class="appt wait"
                       style="grid-column: 2; grid-row: 8/10"
                     >
-                      <b>نرگس حسینی</b
+                      <b>جم هجرتی</b
                       ><span>مشاوره ایمپلنت، در انتظار تأیید</span>
                     </div>
                     <div
                       class="appt mute"
                       style="grid-column: 3; grid-row: 2/4"
                     >
-                      <b>کیان فرهادی</b><span>ارتودنسی، تنظیم ماهانه</span>
+                      <b>جم هجرتی</b><span>ارتودنسی، تنظیم ماهانه</span>
                     </div>
                     <div class="appt" style="grid-column: 3; grid-row: 5/6">
-                      <b>مینا صالحی</b>
+                      <b>ناصر اسپری‌پور</b>
                     </div>
                     <div class="appt" style="grid-column: 3; grid-row: 6/8">
-                      <b>علی رضایی</b><span>جرم‌گیری و بروساژ</span>
+                      <b>محمد طالبی</b><span>جرم‌گیری و بروساژ</span>
                     </div>
                     <div
                       class="appt wait"
                       style="grid-column: 3; grid-row: 8/9"
                     >
-                      <b>آرش توکلی</b>
+                      <b>محمد طالبی</b>
                     </div>
                     <span class="now" style="grid-row: 4"></span>
                   </div>
@@ -3295,9 +3283,9 @@
               >
                 <div aria-hidden="true">
                   <div class="pt-h">
-                    <span class="av av-t av-lg">م‌ا</span>
+                    <span class="av av-t av-lg">ن‌ا</span>
                     <div>
-                      <h4>مریم احمدی</h4>
+                      <h4>ناصر اسپری‌پور</h4>
                       <p>
                         ۳۴ ساله، پرونده ۱۰۴۲،
                         <span dir="ltr">۰۹۱۲ ••• ۴۵ ۱۸</span>
@@ -3414,20 +3402,20 @@
                     <ul class="rows">
                       <li>
                         <span class="who"
-                          ><b>سارا محمدی</b><span>ترمیم، کارت‌خوان</span></span
+                          ><b>محمد طالبی</b><span>ترمیم، کارت‌خوان</span></span
                         ><span class="amt num">۳٬۲۰۰٬۰۰۰</span
                         ><span class="badge b-ok">پرداخت شد</span>
                       </li>
                       <li>
                         <span class="who"
-                          ><b>رضا کریمی</b
+                          ><b>جم هجرتی</b
                           ><span>عصب‌کشی، قسط ۲ از ۳</span></span
                         ><span class="amt num">۴٬۵۰۰٬۰۰۰</span
                         ><span class="badge b-debt">سررسید گذشته</span>
                       </li>
                       <li>
                         <span class="who"
-                          ><b>علی رضایی</b><span>جرم‌گیری، نقدی</span></span
+                          ><b>محمد طالبی</b><span>جرم‌گیری، نقدی</span></span
                         ><span class="amt num">۱٬۲۰۰٬۰۰۰</span
                         ><span class="badge b-ok">پرداخت شد</span>
                       </li>
@@ -3491,10 +3479,10 @@
                     </div>
                   </div>
                   <div class="msg-prev">
-                    <h4>گفت‌وگو با مریم احمدی</h4>
+                    <h4>گفت‌وگو با ناصر اسپری‌پور</h4>
                     <div class="bub me">
-                      خانم احمدی عزیز، نوبت شما فردا یکشنبه ۱۲ مهر ساعت ۱۰:۳۰ در
-                      مطب دکتر رستمی است. برای تأیید، عدد ۱ را بفرستید.
+                      آقای اسپری‌پور عزیز، نوبت شما فردا یکشنبه ۱۲ مهر ساعت ۱۰:۳۰ در
+                      مطب دکتر طالبی است. برای تأیید، عدد ۱ را بفرستید.
                     </div>
                     <div class="bub-meta end">ارسال شد، ۱۸:۰۰</div>
                     <div class="bub">۱</div>
@@ -3566,480 +3554,6 @@
         </div>
       </section>
 
-      <!-- ============================ تجربه محصول ============================ -->
-      <section class="sec sec-mist xp" id="experience" aria-labelledby="xp-h">
-        <div class="xp-sticky">
-          <div class="wrap">
-            <div class="sec-head xp-head">
-              <h2 id="xp-h">همه‌چیز، همان‌جایی که انتظار دارید</h2>
-            </div>
-            <div class="win xp-win">
-              <div class="win-bar" aria-hidden="true">
-                <i></i><i></i><i></i><b id="xp-title">تقویم</b>
-              </div>
-              <div class="app">
-                <div
-                  class="side"
-                  role="tablist"
-                  aria-label="بخش‌های نرم‌افزار"
-                  aria-orientation="vertical"
-                >
-                  <div class="side-brand" aria-hidden="true">
-                    <svg><use href="#i-tooth" /></svg>مینا
-                  </div>
-                  <button
-                    class="side-item"
-                    role="tab"
-                    type="button"
-                    id="xt-0"
-                    aria-controls="xv-0"
-                    aria-selected="true"
-                  >
-                    <svg class="ico" aria-hidden="true">
-                      <use href="#i-cal" />
-                    </svg>
-                    تقویم
-                  </button>
-                  <button
-                    class="side-item"
-                    role="tab"
-                    type="button"
-                    id="xt-1"
-                    aria-controls="xv-1"
-                    aria-selected="false"
-                    tabindex="-1"
-                  >
-                    <svg class="ico" aria-hidden="true">
-                      <use href="#i-users" />
-                      </svg>بیماران
-                  </button>
-                  <button
-                    class="side-item"
-                    role="tab"
-                    type="button"
-                    id="xt-2"
-                    aria-controls="xv-2"
-                    aria-selected="false"
-                    tabindex="-1"
-                  >
-                    <svg class="ico" aria-hidden="true">
-                      <use href="#i-card" /></svg>پرداخت‌ها
-                  </button>
-                  <button
-                    class="side-item"
-                    role="tab"
-                    type="button"
-                    id="xt-3"
-                    aria-controls="xv-3"
-                    aria-selected="false"
-                    tabindex="-1"
-                  >
-                    <svg class="ico" aria-hidden="true">
-                      <use href="#i-chart" /></svg>گزارش‌ها
-                  </button>
-                  <button
-                    class="side-item"
-                    role="tab"
-                    type="button"
-                    id="xt-4"
-                    aria-controls="xv-4"
-                    aria-selected="false"
-                    tabindex="-1"
-                  >
-                    <svg class="ico" aria-hidden="true">
-                      <use href="#i-gear" /></svg>تنظیمات
-                  </button>
-                  <div class="side-foot" aria-hidden="true">
-                    <span class="av av-t">ن‌ر</span>دکتر نیلوفر رستمی
-                  </div>
-                </div>
-                <div class="main">
-                  <!-- تقویم -->
-                  <div
-                    class="xp-view"
-                    role="tabpanel"
-                    id="xv-0"
-                    aria-labelledby="xt-0"
-                  >
-                    <div class="top">
-                      <div>
-                        <div class="top-title">مهر ۱۴۰۵</div>
-                        <div class="top-sub">۱۸۶ نوبت در این ماه</div>
-                      </div>
-                      <span class="ui-btn"
-                        ><svg class="ico" aria-hidden="true">
-                          <use href="#i-plus" /></svg>نوبت جدید</span
-                      >
-                    </div>
-                    <div class="xcal" data-xcal></div>
-                  </div>
-                  <!-- بیماران -->
-                  <div
-                    class="xp-view"
-                    role="tabpanel"
-                    id="xv-1"
-                    aria-labelledby="xt-1"
-                    hidden
-                  >
-                    <div class="top">
-                      <div>
-                        <div class="top-title">بیماران</div>
-                        <div class="top-sub">۱٬۲۴۸ پرونده</div>
-                      </div>
-                      <span class="ui-btn"
-                        ><svg class="ico" aria-hidden="true">
-                          <use href="#i-plus" /></svg>بیمار جدید</span
-                      >
-                    </div>
-                    <div class="panel">
-                      <table class="tbl">
-                        <thead>
-                          <tr>
-                            <th>نام بیمار</th>
-                            <th class="hide-s">شماره تماس</th>
-                            <th>آخرین مراجعه</th>
-                            <th class="hide-s">درمان جاری</th>
-                            <th>مانده حساب</th>
-                          </tr>
-                        </thead>
-                        <tbody>
-                          <tr>
-                            <td><b>مریم احمدی</b></td>
-                            <td
-                              class="hide-s"
-                              dir="ltr"
-                              style="text-align: right"
-                            >
-                              ۰۹۱۲ ••• ۴۵ ۱۸
-                            </td>
-                            <td>امروز</td>
-                            <td class="hide-s">معاینه دوره‌ای</td>
-                            <td><span class="badge b-debt">۲٬۵۰۰٬۰۰۰</span></td>
-                          </tr>
-                          <tr>
-                            <td><b>رضا کریمی</b></td>
-                            <td
-                              class="hide-s"
-                              dir="ltr"
-                              style="text-align: right"
-                            >
-                              ۰۹۳۵ ••• ۲۰ ۷۷
-                            </td>
-                            <td>امروز</td>
-                            <td class="hide-s">عصب‌کشی</td>
-                            <td><span class="badge b-debt">۴٬۵۰۰٬۰۰۰</span></td>
-                          </tr>
-                          <tr>
-                            <td><b>سارا محمدی</b></td>
-                            <td
-                              class="hide-s"
-                              dir="ltr"
-                              style="text-align: right"
-                            >
-                              ۰۹۱۹ ••• ۶۳ ۰۲
-                            </td>
-                            <td>امروز</td>
-                            <td class="hide-s">ترمیم</td>
-                            <td><span class="badge b-ok">تسویه</span></td>
-                          </tr>
-                          <tr>
-                            <td><b>بهرام اکبری</b></td>
-                            <td
-                              class="hide-s"
-                              dir="ltr"
-                              style="text-align: right"
-                            >
-                              ۰۹۱۲ ••• ۱۱ ۹۴
-                            </td>
-                            <td>۷ مهر</td>
-                            <td class="hide-s">ایمپلنت</td>
-                            <td><span class="badge b-ok">تسویه</span></td>
-                          </tr>
-                          <tr>
-                            <td><b>حمید صادقی</b></td>
-                            <td
-                              class="hide-s"
-                              dir="ltr"
-                              style="text-align: right"
-                            >
-                              ۰۹۰۱ ••• ۸۸ ۳۵
-                            </td>
-                            <td>۳ مهر</td>
-                            <td class="hide-s">روکش</td>
-                            <td><span class="badge b-debt">۶٬۲۰۰٬۰۰۰</span></td>
-                          </tr>
-                          <tr>
-                            <td><b>زهرا موسوی</b></td>
-                            <td
-                              class="hide-s"
-                              dir="ltr"
-                              style="text-align: right"
-                            >
-                              ۰۹۲۱ ••• ۵۰ ۶۱
-                            </td>
-                            <td>۲۹ شهریور</td>
-                            <td class="hide-s">جرم‌گیری</td>
-                            <td><span class="badge b-ok">تسویه</span></td>
-                          </tr>
-                          <tr>
-                            <td><b>کاوه مرادی</b></td>
-                            <td
-                              class="hide-s"
-                              dir="ltr"
-                              style="text-align: right"
-                            >
-                              ۰۹۱۳ ••• ۷۲ ۴۰
-                            </td>
-                            <td>۲۵ شهریور</td>
-                            <td class="hide-s">جراحی</td>
-                            <td><span class="badge b-debt">۱٬۸۰۰٬۰۰۰</span></td>
-                          </tr>
-                        </tbody>
-                      </table>
-                    </div>
-                  </div>
-                  <!-- پرداخت‌ها -->
-                  <div
-                    class="xp-view"
-                    role="tabpanel"
-                    id="xv-2"
-                    aria-labelledby="xt-2"
-                    hidden
-                  >
-                    <div class="top">
-                      <div>
-                        <div class="top-title">پرداخت‌ها</div>
-                        <div class="top-sub">مهر ۱۴۰۵</div>
-                      </div>
-                      <span class="ui-btn"
-                        ><svg class="ico" aria-hidden="true">
-                          <use href="#i-plus" /></svg>ثبت پرداخت</span
-                      >
-                    </div>
-                    <div class="panel">
-                      <table class="tbl">
-                        <thead>
-                          <tr>
-                            <th class="hide-s">تاریخ</th>
-                            <th>بیمار</th>
-                            <th class="hide-s">بابت</th>
-                            <th>مبلغ (تومان)</th>
-                            <th class="hide-s">روش</th>
-                            <th>وضعیت</th>
-                          </tr>
-                        </thead>
-                        <tbody>
-                          <tr>
-                            <td class="hide-s">۱۱ مهر</td>
-                            <td><b>سارا محمدی</b></td>
-                            <td class="hide-s">ترمیم دندان ۳۶</td>
-                            <td class="num">۳٬۲۰۰٬۰۰۰</td>
-                            <td class="hide-s">کارت‌خوان</td>
-                            <td><span class="badge b-ok">پرداخت شد</span></td>
-                          </tr>
-                          <tr>
-                            <td class="hide-s">۱۰ مهر</td>
-                            <td><b>رضا کریمی</b></td>
-                            <td class="hide-s">عصب‌کشی، قسط ۲</td>
-                            <td class="num">۴٬۵۰۰٬۰۰۰</td>
-                            <td class="hide-s">اقساط</td>
-                            <td>
-                              <span class="badge b-debt">سررسید گذشته</span>
-                            </td>
-                          </tr>
-                          <tr>
-                            <td class="hide-s">۹ مهر</td>
-                            <td><b>علی رضایی</b></td>
-                            <td class="hide-s">جرم‌گیری</td>
-                            <td class="num">۱٬۲۰۰٬۰۰۰</td>
-                            <td class="hide-s">نقدی</td>
-                            <td><span class="badge b-ok">پرداخت شد</span></td>
-                          </tr>
-                          <tr>
-                            <td class="hide-s">۷ مهر</td>
-                            <td><b>بهرام اکبری</b></td>
-                            <td class="hide-s">ایمپلنت، پیش‌پرداخت</td>
-                            <td class="num">۱۲٬۰۰۰٬۰۰۰</td>
-                            <td class="hide-s">کارت به کارت</td>
-                            <td><span class="badge b-ok">پرداخت شد</span></td>
-                          </tr>
-                          <tr>
-                            <td class="hide-s">۵ مهر</td>
-                            <td><b>نرگس حسینی</b></td>
-                            <td class="hide-s">روکش</td>
-                            <td class="num">۳٬۴۰۰٬۰۰۰</td>
-                            <td class="hide-s">اقساط</td>
-                            <td>
-                              <span class="badge b-wait">سررسید ۱۵ مهر</span>
-                            </td>
-                          </tr>
-                          <tr>
-                            <td class="hide-s">۳ مهر</td>
-                            <td><b>حمید صادقی</b></td>
-                            <td class="hide-s">روکش، دو واحد</td>
-                            <td class="num">۶٬۲۰۰٬۰۰۰</td>
-                            <td class="hide-s">اقساط</td>
-                            <td>
-                              <span class="badge b-debt">پرداخت نشده</span>
-                            </td>
-                          </tr>
-                          <tr>
-                            <td class="hide-s">۲ مهر</td>
-                            <td><b>زهرا موسوی</b></td>
-                            <td class="hide-s">جرم‌گیری</td>
-                            <td class="num">۱٬۲۰۰٬۰۰۰</td>
-                            <td class="hide-s">کارت‌خوان</td>
-                            <td><span class="badge b-ok">پرداخت شد</span></td>
-                          </tr>
-                        </tbody>
-                      </table>
-                    </div>
-                  </div>
-                  <!-- گزارش‌ها -->
-                  <div
-                    class="xp-view"
-                    role="tabpanel"
-                    id="xv-3"
-                    aria-labelledby="xt-3"
-                    hidden
-                  >
-                    <div class="top">
-                      <div>
-                        <div class="top-title">گزارش‌ها</div>
-                        <div class="top-sub">از فروردین تا مهر ۱۴۰۵</div>
-                      </div>
-                      <span class="ui-btn alt">خروجی گزارش</span>
-                    </div>
-                    <div class="rep-grid">
-                      <div class="panel">
-                        <div class="panel-h">
-                          درآمد ماهانه<span>میلیون تومان</span>
-                        </div>
-                        <div class="panel-b">
-                          <ul class="vbars">
-                            <li><i style="--v: 34%"></i>فروردین</li>
-                            <li><i style="--v: 52%"></i>اردیبهشت</li>
-                            <li><i style="--v: 48%"></i>خرداد</li>
-                            <li><i style="--v: 70%"></i>تیر</li>
-                            <li><i style="--v: 78%"></i>مرداد</li>
-                            <li><i style="--v: 96%"></i>شهریور</li>
-                            <li><i style="--v: 42%"></i>مهر</li>
-                          </ul>
-                        </div>
-                      </div>
-                      <div class="panel">
-                        <div class="panel-h">سهم درمان‌ها</div>
-                        <div class="panel-b">
-                          <ul class="bars">
-                            <li>ایمپلنت<i style="--v: 32%"></i><em>۳۲٪</em></li>
-                            <li>ترمیم<i style="--v: 24%"></i><em>۲۴٪</em></li>
-                            <li>عصب‌کشی<i style="--v: 19%"></i><em>۱۹٪</em></li>
-                            <li>
-                              ارتودنسی<i style="--v: 15%"></i><em>۱۵٪</em>
-                            </li>
-                            <li>
-                              جرم‌گیری<i style="--v: 10%"></i><em>۱۰٪</em>
-                            </li>
-                          </ul>
-                        </div>
-                      </div>
-                    </div>
-                    <dl
-                      class="kpis"
-                      style="
-                        margin-block-start: 10px;
-                        grid-template-columns: repeat(3, minmax(0, 1fr));
-                      "
-                    >
-                      <div class="kpi">
-                        <dt>بیماران جدید</dt>
-                        <dd>۳۴</dd>
-                      </div>
-                      <div class="kpi">
-                        <dt>حضور در نوبت</dt>
-                        <dd>۹۲٪</dd>
-                      </div>
-                      <div class="kpi">
-                        <dt>نوبت‌های مهر</dt>
-                        <dd>۱۸۶</dd>
-                      </div>
-                    </dl>
-                  </div>
-                  <!-- تنظیمات -->
-                  <div
-                    class="xp-view"
-                    role="tabpanel"
-                    id="xv-4"
-                    aria-labelledby="xt-4"
-                    hidden
-                  >
-                    <div class="top">
-                      <div>
-                        <div class="top-title">تنظیمات</div>
-                        <div class="top-sub">مطب دندان‌پزشکی دکتر رستمی</div>
-                      </div>
-                    </div>
-                    <div class="panel">
-                      <ul class="set">
-                        <li>
-                          <div>
-                            <b>ساعت کاری مطب</b
-                            ><span
-                              >شنبه تا چهارشنبه ۹ تا ۱۹، پنجشنبه ۹ تا ۱۲</span
-                            >
-                          </div>
-                          <span class="ui-btn alt">ویرایش</span>
-                        </li>
-                        <li>
-                          <div>
-                            <b>خدمات و تعرفه‌ها</b
-                            ><span>۲۴ خدمت تعریف شده</span>
-                          </div>
-                          <span class="ui-btn alt">ویرایش</span>
-                        </li>
-                        <li>
-                          <div>
-                            <b>کاربران و دسترسی‌ها</b
-                            ><span>۲ دندان‌پزشک، ۱ منشی، ۱ دستیار</span>
-                          </div>
-                          <span class="ui-btn alt">مدیریت</span>
-                        </li>
-                        <li>
-                          <div>
-                            <b>اتصال رادیوگرافی دیجیتال</b
-                            ><span
-                              >تصاویر مستقیم در پرونده بیمار ذخیره می‌شود</span
-                            >
-                          </div>
-                          <span class="badge b-ok">متصل</span>
-                        </li>
-                        <li>
-                          <div>
-                            <b>یادآوری خودکار نوبت</b
-                            ><span>یک روز پیش از نوبت، ساعت ۱۸:۰۰</span>
-                          </div>
-                          <i class="tog on"></i>
-                        </li>
-                        <li>
-                          <div>
-                            <b>پیام پیگیری پس از درمان</b
-                            ><span>دو روز پس از مراجعه</span>
-                          </div>
-                          <i class="tog on"></i>
-                        </li>
-                      </ul>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <p class="xp-hint" aria-hidden="true">
-              بخش‌های دیگر را از فهرست کناری انتخاب کنید.
-            </p>
-          </div>
-        </div>
-      </section>
-
       <!-- ============================ دستیار هوشمند ============================ -->
       <section class="sec ai" id="assistant" aria-labelledby="ai-h">
         <div class="wrap ai-grid">
@@ -4079,7 +3593,7 @@
 
           <div class="chat" data-reveal>
             <div class="chat-h">
-              <svg class="ico" aria-hidden="true"><use href="#i-spark" /></svg>دستیار مینا<span>شنبه ۱۱ مهر</span>
+              <svg class="ico" aria-hidden="true"><use href="#i-spark" /></svg>دستیار ویترا لایف<span>شنبه ۱۱ مهر</span>
             </div>
             <div class="chat-b" aria-live="polite">
               <div class="chat-set" data-set="0">
@@ -4106,23 +3620,23 @@
                   <p>۵ بیمار با مجموع بدهی ۱۸٬۴۰۰٬۰۰۰ تومان پیدا شد.</p>
                   <table>
                     <tr>
-                      <td>حمید صادقی</td>
+                      <td>ناصر اسپری‌پور</td>
                       <td>۶٬۲۰۰٬۰۰۰</td>
                     </tr>
                     <tr>
-                      <td>رضا کریمی</td>
+                      <td>جم هجرتی</td>
                       <td>۴٬۵۰۰٬۰۰۰</td>
                     </tr>
                     <tr>
-                      <td>نرگس حسینی</td>
+                      <td>جم هجرتی</td>
                       <td>۳٬۴۰۰٬۰۰۰</td>
                     </tr>
                     <tr>
-                      <td>مریم احمدی</td>
+                      <td>ناصر اسپری‌پور</td>
                       <td>۲٬۵۰۰٬۰۰۰</td>
                     </tr>
                     <tr>
-                      <td>کاوه مرادی</td>
+                      <td>محمد طالبی</td>
                       <td>۱٬۸۰۰٬۰۰۰</td>
                     </tr>
                   </table>
@@ -4137,15 +3651,15 @@
                   <p>۱۲ بیمار پیدا شد.</p>
                   <table>
                     <tr>
-                      <td>الهام نوری</td>
+                      <td>جم هجرتی</td>
                       <td style="color: #a9c0be">آخرین مراجعه: ۱۴ اسفند</td>
                     </tr>
                     <tr>
-                      <td>امیر جعفری</td>
+                      <td>ناصر اسپری‌پور</td>
                       <td style="color: #a9c0be">آخرین مراجعه: ۲ اسفند</td>
                     </tr>
                     <tr>
-                      <td>لیلا قاسمی</td>
+                      <td>محمد طالبی</td>
                       <td style="color: #a9c0be">آخرین مراجعه: ۲۰ بهمن</td>
                     </tr>
                   </table>
@@ -4163,179 +3677,10 @@
         </div>
       </section>
 
-      <!-- ============================ موقعیت‌های واقعی ============================ -->
-      <section class="sec" aria-labelledby="cases-h">
-        <div class="wrap">
-          <div class="sec-head">
-            <h2 id="cases-h">برای اتفاق‌هایی که هر روز در مطب می‌افتد</h2>
-          </div>
-          <div class="cases">
-            <article class="case">
-              <div class="case-stage">
-                <div
-                  class="win win-flat"
-                  role="img"
-                  aria-label="فرم ثبت بیمار جدید"
-                >
-                  <div class="mini" aria-hidden="true">
-                    <div class="mini-h">بیمار جدید<span>پرونده ۱۲۴۹</span></div>
-                    <div class="fld">
-                      نام و نام خانوادگی<span>آرش توکلی</span>
-                    </div>
-                    <div class="fld-2">
-                      <div class="fld">
-                        شماره موبایل<span
-                          dir="ltr"
-                          style="justify-content: flex-end"
-                          >۰۹۱۲ ••• ۳۰ ۵۵</span
-                        >
-                      </div>
-                      <div class="fld">سال تولد<span>۱۳۷۱</span></div>
-                    </div>
-                    <div class="fld">
-                      حساسیت یا بیماری زمینه‌ای<span class="focus">دیابت</span>
-                    </div>
-                    <span
-                      class="ui-btn"
-                      style="justify-content: center; height: 34px"
-                      >ایجاد پرونده</span
-                    >
-                  </div>
-                </div>
-              </div>
-              <h3>یک بیمار جدید</h3>
-              <p>ثبت اطلاعات و ایجاد پرونده</p>
-            </article>
-
-            <article class="case">
-              <div class="case-stage">
-                <div
-                  class="win win-flat"
-                  role="img"
-                  aria-label="برنامه نوبت‌های امروز"
-                >
-                  <div aria-hidden="true">
-                    <div class="panel-h" style="padding: 12px 14px">
-                      برنامه امروز<span>شنبه ۱۱ مهر</span>
-                    </div>
-                    <ul class="rows">
-                      <li>
-                        <span class="t">۹:۰۰</span
-                        ><span class="who"
-                          ><b>سارا محمدی</b><span>ترمیم دندان ۳۶</span></span
-                        ><span class="badge b-ok">حاضر</span>
-                      </li>
-                      <li>
-                        <span class="t">۹:۴۵</span
-                        ><span class="who"
-                          ><b>رضا کریمی</b><span>عصب‌کشی</span></span
-                        ><span class="badge">تأیید شده</span>
-                      </li>
-                      <li>
-                        <span class="t">۱۰:۳۰</span
-                        ><span class="who"
-                          ><b>مریم احمدی</b
-                          ><span>معاینه و رادیوگرافی</span></span
-                        ><span class="badge">تأیید شده</span>
-                      </li>
-                      <li>
-                        <span class="t">۱۲:۰۰</span
-                        ><span class="who"
-                          ><b>نرگس حسینی</b><span>مشاوره ایمپلنت</span></span
-                        ><span class="badge b-wait">در انتظار</span>
-                      </li>
-                    </ul>
-                  </div>
-                </div>
-              </div>
-              <h3>شروع یک روز کاری</h3>
-              <p>مشاهده نوبت‌ها و برنامه روز</p>
-            </article>
-
-            <article class="case">
-              <div class="case-stage">
-                <div
-                  class="win win-flat"
-                  role="img"
-                  aria-label="ثبت پرداخت و مانده حساب بیمار"
-                >
-                  <div class="mini" aria-hidden="true">
-                    <div class="mini-h">ثبت پرداخت<span>رضا کریمی</span></div>
-                    <dl class="sum">
-                      <div>
-                        <dt>هزینه درمان</dt>
-                        <dd class="num">۱۳٬۵۰۰٬۰۰۰ تومان</dd>
-                      </div>
-                      <div>
-                        <dt>پرداخت‌های قبلی</dt>
-                        <dd class="num">۴٬۵۰۰٬۰۰۰ تومان</dd>
-                      </div>
-                      <div>
-                        <dt>پرداخت امروز، کارت‌خوان</dt>
-                        <dd class="num" style="color: var(--teal)">
-                          ۴٬۵۰۰٬۰۰۰ تومان
-                        </dd>
-                      </div>
-                      <div class="total">
-                        <dt>مانده حساب</dt>
-                        <dd class="num">۴٬۵۰۰٬۰۰۰ تومان</dd>
-                      </div>
-                    </dl>
-                    <span
-                      class="ui-btn"
-                      style="justify-content: center; height: 34px"
-                      >ثبت پرداخت</span
-                    >
-                  </div>
-                </div>
-              </div>
-              <h3>پرداخت و بدهی</h3>
-              <p>ثبت پرداخت و مشاهده مانده حساب</p>
-            </article>
-
-            <article class="case">
-              <div class="case-stage">
-                <div
-                  class="win win-flat"
-                  role="img"
-                  aria-label="سابقه مراجعات بیمار و پیام پیگیری"
-                >
-                  <div class="mini" aria-hidden="true">
-                    <div class="mini-h">
-                      بهرام اکبری<span>ایمپلنت، مرحله اول</span>
-                    </div>
-                    <ul class="tl">
-                      <li>جراحی ایمپلنت انجام شد<span>۷ مهر</span></li>
-                      <li>پیام پیگیری ارسال شد<span>۹ مهر، ۱۰:۰۰</span></li>
-                      <li>
-                        بیمار پاسخ داد: «درد ندارم، ممنون.»<span
-                          >۹ مهر، ۱۰:۲۴</span
-                        >
-                      </li>
-                      <li>
-                        نوبت بعدی: کشیدن بخیه<span>یکشنبه ۱۲ مهر، ۱۶:۰۰</span>
-                      </li>
-                    </ul>
-                    <span
-                      class="ui-btn alt"
-                      style="justify-content: center; height: 34px"
-                      ><svg class="ico"><use href="#i-chat" /></svg>ارسال
-                      پیام</span
-                    >
-                  </div>
-                </div>
-              </div>
-              <h3>پیگیری بیمار</h3>
-              <p>مشاهده سابقه و ارتباط با بیمار</p>
-            </article>
-          </div>
-        </div>
-      </section>
-
       <!-- ============================ شروع کار ============================ -->
       <section
         class="sec"
-        style="padding-block-start: 0"
+        style="padding-block-start: 12"
         aria-labelledby="how-h"
       >
         <div class="wrap">
@@ -4411,13 +3756,6 @@
             <button
               class="btn btn-primary btn-lg"
               type="button"
-              data-open="signup"
-            >
-              شروع رایگان
-            </button>
-            <button
-              class="btn btn-ghost btn-lg"
-              type="button"
               data-open="partner"
               data-type="درخواست همکاری"
             >
@@ -4433,9 +3771,9 @@
 
       <!-- ============================ پرسش‌های متداول ============================ -->
       <section
-        class="sec"
+        class="sec sec-mist"
         id="faq"
-        style="padding-block-start: 0"
+        style="padding-block-start: 8"
         aria-labelledby="faq-h"
       >
         <div class="wrap faq-grid">
@@ -4484,27 +3822,6 @@
                     بله. محیط نرم‌افزار برای موبایل و تبلت هم طراحی شده است و
                     می‌توانید بیرون از مطب نیز به برنامه روزانه و اطلاعات
                     بیماران دسترسی داشته باشید.
-                  </p>
-                </div>
-              </div>
-            </div>
-            <div class="faq-item">
-              <h3>
-                <button
-                  class="faq-q"
-                  type="button"
-                  aria-expanded="false"
-                  aria-controls="fa-3"
-                  id="fq-3"
-                >
-                  آیا نسخه رایگان وجود دارد؟<i aria-hidden="true"></i>
-                </button>
-              </h3>
-              <div class="faq-a" id="fa-3" role="region" aria-labelledby="fq-3">
-                <div>
-                  <p>
-                    بله. می‌توانید رایگان شروع کنید و با محیط نرم‌افزار آشنا
-                    شوید.
                   </p>
                 </div>
               </div>
@@ -4581,31 +3898,6 @@
           </div>
         </div>
       </section>
-
-      <!-- ============================ فراخوان پایانی ============================ -->
-      <section class="final sec-mist" aria-labelledby="final-h">
-        <div class="wrap">
-          <h2 id="final-h">مطب شما می‌تواند ساده‌تر اداره شود.</h2>
-          <p>همین امروز شروع کنید.</p>
-          <div class="final-acts">
-            <button
-              class="btn btn-primary btn-lg"
-              type="button"
-              data-open="signup"
-            >
-              شروع رایگان
-            </button>
-            <button
-              class="link"
-              type="button"
-              data-open="partner"
-              data-type="درخواست همکاری"
-            >
-              درخواست همکاری
-            </button>
-          </div>
-        </div>
-      </section>
     </main>
 
     <!-- ============================ پانویس ============================ -->
@@ -4614,7 +3906,7 @@
         <div class="foot-grid">
           <div class="foot-brand">
             <a class="brand" href="#top"
-              ><svg aria-hidden="true"><use href="#i-tooth" /></svg>مینا</a
+              > <img src="./vitra-life-favicon.svg" alt="" width="36" height="36" />ویترا لایف</a
             >
             <p>نرم‌افزار مدیریت مطب دندان‌پزشکی</p>
           </div>
@@ -4623,7 +3915,7 @@
             <ul>
               <li><a href="#product">محصول</a></li>
               <li><a href="#features">امکانات</a></li>
-              <li><a href="#start">قیمت</a></li>
+              <li><a href="#start">درخواست همکاری</a></li>
               <li><a href="#faq">پرسش‌های متداول</a></li>
             </ul>
           </nav>
@@ -4653,7 +3945,7 @@
           </svg>
         </button>
         <form novalidate data-form="signup">
-          <h2 id="su-h">شروع رایگان</h2>
+          <h2 id="su-h">بو رایگان</h2>
           <p class="sub" id="su-sub">
             برای ساخت حساب، شماره موبایل خود را وارد کنید.
           </p>
@@ -5083,10 +4375,10 @@
           resetDialog(dlg);
           if (name === "signup") {
             var login = trigger.dataset.mode === "login";
-            $("#su-h").textContent = login ? "ورود" : "شروع رایگان";
+            $("#su-h").textContent = login ? "ورود" : "درخواست دمو";
             $("#su-sub").textContent = login
               ? "برای ورود، شماره موبایل خود را وارد کنید."
-              : "برای ساخت حساب، شماره موبایل خود را وارد کنید.";
+              : "برای درخواست دمو، شماره موبایل خود را وارد کنید.";
             $("#su-terms").hidden = login;
           }
           if (name === "partner") {
